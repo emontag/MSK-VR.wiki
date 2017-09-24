@@ -9,3 +9,4 @@
 * Draft weekly status email 
 * Link to deliverables in artifacts sheet
 ### Call with Dan Stein and MSKCC every 2 weeks
+* Update MSK-CC Teamwork daily with key insights, questions

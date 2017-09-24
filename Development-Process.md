@@ -11,5 +11,6 @@
 ### Skype call to do retro (Sunday)
 * Review deliverables 
 * Summarize research/key conversations/technology breakthroughs
-* Draft weekly status email 
+* Draft weekly status email
+* Update progress log 
 * Link to deliverables in artifacts sheet

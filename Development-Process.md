@@ -1,4 +1,3 @@
-# Development Process
 ## Weekly 6-day Sprints (Tues-Sun)
 ### Sprint Kick-off (Tues)
 * Identify key milestones

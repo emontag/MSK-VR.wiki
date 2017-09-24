@@ -7,6 +7,7 @@
 ### Deep Dive Work (Thurs/Fri)
 * Finish HW assignments
 * Work on additional projects
+* Discuss roadblocks and insights from research
 * Visit MSKCC Lab to work with VR
 ### Skype call to do retro (Sunday)
 * Review deliverables 

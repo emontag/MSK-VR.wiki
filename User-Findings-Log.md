@@ -33,17 +33,16 @@ I really loved the part when you said that the patient can “Speak and Hear” 
 (…..thinking for a while…..) Try and see if VR can help in building up WILL POWER and PHYSICAL ACTIVITY. Given bed-ridden nature of the treatment, the patient can quickly get into a lot of depression (especially when cancer stage is higher) and therefore a little exercise/yoga while sitting on the bed and a peace of mind to ensure toughness of character is maintained throughout is invaluable to any Cancer patient.
 
 
-* Participant Name: Ben
+**Participant Name: Ben**
 
-        * Relevant Attributes: Has used VR (HTC Vive and early Oculus prototypes); Does not play online games; Has not been hospitalized for an extended period.
+**Relevant Attributes:** Has used VR (HTC Vive and early Oculus prototypes); Does not play online games; Has not been hospitalized for an extended period.
 
-        * Key Insights:
+**Key Insights:**
+1. Felt that interactivity was central to his experience of VR. The ability to move around the environment and interact with objects gave the experience an important depth. 
 
-               * Felt that interactivity was central to his experience of VR. The ability to move around the environment and interact with objects gave the experience an important depth. 
+2. Felt that lower end experience were more likely to induce nausea and less immersive. Did not have these issues with Vive
 
-               * Felt that lower end experience were more likely to induce nausea and less immersive. Did not have these issues with Vive
-
-               * Really enjoyed the experience of creating 3D objects in a communal virtual setting. Getting to see another person's work and interact with it in real time.
+3. Really enjoyed the experience of creating 3D objects in a communal virtual setting. Getting to see another person's work and interact with it in real time.
 
 * Participant Name: 
 * Participant Name: 

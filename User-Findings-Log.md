@@ -2,8 +2,7 @@
 We have stressed to our company champion that testing on patients will be important, but we are still waiting on the greenlight to arrange the interviews. In light of that, we have interviewed people who have experienced VR or experienced long times in a hospital. 
 
 *** Participant Name**: Brett Leibowitz
-   * Brett is a CT student who owns the Google Pixel and Daydream VR headset. 
-   * Key Insights: 
+   Brett is a CT student who owns the Google Pixel and Daydream VR headset. 
   1. He hasn't used the daydream in two months because has been using the Vive for school and is more interested in it. 
   2. **Daydream (Mobile) vs Vive**: The controller tracking and being able to put yourself in the system, phone overheats quickly, lagging is annoying. The daydream gives him a headache. 
   3. **Multi-Player Games**:  He has never been in a multiplayer game but has been in rooms with strangers. He thought it was very interesting how real life social norms applied in virtual spaces (i.e. you don't just talk to strangers). Liked playing frisbee, playing music and cooking in the virtual worlds. 

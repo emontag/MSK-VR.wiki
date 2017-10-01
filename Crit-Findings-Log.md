@@ -6,7 +6,7 @@
 2. Spatial concerns should be addressed.
    * One ideas was to only allow patients to use VR when sitting so it limits accidents that may occur.
 
-3. Mobile vs. Non-mobile VR
+3. Mobile vs. Non-mobile VR and practicality of usage in a hospital environment. 
 
 
 ## Crit #2

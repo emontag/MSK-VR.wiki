@@ -9,7 +9,8 @@ We have stressed to our company champion that testing on patients will be import
 
 **Participant Name:** Paula
 1.	**Background:**
- Paula is a Breast Cancer survivor who was treated at a high-end private hospital. It’s almost 5 years since she fully recovered.
+ 
+Paula is a Breast Cancer survivor who was treated at a high-end private hospital. It’s almost 5 years since she fully recovered.
 2.	**What did you feel like while undergoing the procedure:** 
 
 I used to go to Hospital once every 21 days for the Chemotherapy sessions which lasted 6-8 hours. This continued for about 5 months and those were excruciating times. Post that I used to go for radiations session every day for 3 weeks straight.

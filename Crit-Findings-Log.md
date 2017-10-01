@@ -1,6 +1,3 @@
-# Crit #1:
-## Key Findings:
-# Crit #2:
-## Key Findings:
-# Crit #3:
-## Key Findings:
+## Crit #1 9/26/17
+## Crit #2
+## Crit #3

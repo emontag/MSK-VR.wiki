@@ -44,5 +44,10 @@ I really loved the part when you said that the patient can “Speak and Hear” 
 
 3. Really enjoyed the experience of creating 3D objects in a communal virtual setting. Getting to see another person's work and interact with it in real time.
 
-* Participant Name: 
+* Participant Name: Andrew Liu
+  1. **Background**: Andrew is a sales engineer at AppDynamics who plays online multiplayer games and owns an Oculus Rift with the Touch controllers. A couple of years ago he had to undergo surgery for removal of a cyst in his stomach.
+  2. **Opinion on Oculus**: The VR experience is very immersive and entertaining. He has played numerous VR games, such as mountain climbing, space exploration, war time simulations, and driving simulators. The experience is very addicting and feels very immersive. He had very little difficulty in setting up the hardware and software but found the idea of using sensors tedious given the limited space of the room and the constant need to shift the sensors' placement depending on the type of VR game being played (i.e. standing up, sitting down, spreading it out for more space)
+  3. **Multiplayer Games**: He plays a few online multiplayer games and regularly interacts with current friends, and regularly meets new people, some of whom he has met in person in group settings. He finds that in the online community, there is a risk of interacting with rude people who harass and cyberbully others.
+  4. **Hospitalization**: About 4 years ago, he had an operation to have a cyst removed from his torso. The amount of pain he had been experiencing was excruciating and caused him to be bedridden. The amount of pain he experienced during the procedure was hard to manage and lasted for the next 2 days. Even after 2 days, the pain still lasted to an extent and caused him to be almost bedridden for a month, in which physical activities were very difficult to attempt.
+
 * Participant Name: 

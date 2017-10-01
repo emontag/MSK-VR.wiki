@@ -3,7 +3,7 @@ We have stressed to our company champion that testing on patients will be import
 
 * Participant Name: Brett Leibowitz
    * Brett is a CT student who owns the Google Pixel and Daydream VR headset. 
-   * Key Insights: 
+   * Key Insights: He hasn't used the daydream in two months. He has been using the Vive for school and is more interested in it. He "absolutely" thinks there is a huge improvement in the system. The controller tracking and being able to put yourself in the system, phone overheats quickly, lagging is annoying. The daydream gives him a headache. 
 * Participant Name:
 * Participant Name: 
 * Participant Name: 

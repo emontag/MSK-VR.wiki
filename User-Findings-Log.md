@@ -50,7 +50,7 @@ I really loved the part when you said that the patient can “Speak and Hear” 
   3. **Multiplayer Games**: He plays a few online multiplayer games and regularly interacts with current friends, and regularly meets new people, some of whom he has met in person in group settings. He finds that in the online community, there is a risk of interacting with rude people who harass and cyberbully others.
   4. **Hospitalization**: About 4 years ago, he had an operation to have a cyst removed from his torso. The amount of pain he had been experiencing was excruciating and caused him to be bedridden. The amount of pain he experienced during the procedure was hard to manage and lasted for the next 2 days. Even after 2 days, the pain still lasted to an extent and caused him to be almost bedridden for a month, in which physical activities were very difficult to attempt.
  
-** Participant Name:** Morris
+**Participant Name:** Morris
 1.	**Background:**
  
 Morris is a survivor of multiple cancers including prostate, thyroid, and lung. 

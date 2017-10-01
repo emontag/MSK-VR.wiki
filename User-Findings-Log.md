@@ -49,5 +49,12 @@ I really loved the part when you said that the patient can “Speak and Hear” 
   2. **Opinion on Oculus**: The VR experience is very immersive and entertaining. He has played numerous VR games, such as mountain climbing, space exploration, war time simulations, and driving simulators. The experience is very addicting and feels very immersive. He had very little difficulty in setting up the hardware and software but found the idea of using sensors tedious given the limited space of the room and the constant need to shift the sensors' placement depending on the type of VR game being played (i.e. standing up, sitting down, spreading it out for more space)
   3. **Multiplayer Games**: He plays a few online multiplayer games and regularly interacts with current friends, and regularly meets new people, some of whom he has met in person in group settings. He finds that in the online community, there is a risk of interacting with rude people who harass and cyberbully others.
   4. **Hospitalization**: About 4 years ago, he had an operation to have a cyst removed from his torso. The amount of pain he had been experiencing was excruciating and caused him to be bedridden. The amount of pain he experienced during the procedure was hard to manage and lasted for the next 2 days. Even after 2 days, the pain still lasted to an extent and caused him to be almost bedridden for a month, in which physical activities were very difficult to attempt.
+ 
+* Participant Name: Morris
+1.	**Background:**
+ 
+Morris is a survivor of multiple cancers including prostate, thyroid, and lung. 
 
-* Participant Name: 
+2.	**What did you feel like while undergoing the procedure:** 
+
+Patient felt anxious and nervous. Some of the Dr's were incompetent and would come in with colds while patient was undergoing treatment, the phlebotomist's could not veins. All told, it was a horrible experience. Patient got sick and was hospitalized for days.  Patient had no way to ease anxiety and nervousness but would have appreciated an opportunity to do so. Communal VR with family sounds like it has potential for the future. 

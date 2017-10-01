@@ -4,7 +4,7 @@
    * Checkout VR Facebook spaces.
 
 2. Spatial concerns should be addressed.
-  *  One ideas was to only allow patients to use VR when sitting so it limits accidents that may occur.
+   * One ideas was to only allow patients to use VR when sitting so it limits accidents that may occur.
 
 ## Crit #2
 ## Crit #3

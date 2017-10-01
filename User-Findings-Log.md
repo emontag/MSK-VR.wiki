@@ -34,10 +34,16 @@ I really loved the part when you said that the patient can “Speak and Hear” 
 
 
 * Participant Name: Ben
+
         * Relevant Attributes: Has used VR (HTC Vive and early Oculus prototypes); Does not play online games; Has not been hospitalized for an extended period.
+
         * Key Insights:
+
                * Felt that interactivity was central to his experience of VR. The ability to move around the environment and interact with objects gave the experience an important depth. 
+
                * Felt that lower end experience were more likely to induce nausea and less immersive. Did not have these issues with Vive
+
                * Really enjoyed the experience of creating 3D objects in a communal virtual setting. Getting to see another person's work and interact with it in real time.
+
 * Participant Name: 
 * Participant Name: 

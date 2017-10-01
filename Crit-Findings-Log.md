@@ -8,6 +8,7 @@
 
 3. Mobile vs. Non-mobile VR and practicality of usage in a hospital environment. 
 
+4. Capitalize on the emotionally compelling aspect of our product when presenting to make people care.
 
 ## Crit #2
 ## Crit #3

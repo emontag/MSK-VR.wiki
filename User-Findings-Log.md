@@ -61,58 +61,80 @@ Patient felt anxious and nervous. Some of the Dr's were incompetent and would co
 
 
 **Participant Name**: Viki (Name Changed)
+
 **Occupation**: Telecommunications Engineer
 
 **What he felt was the biggest promise**:
+
 •	Allowing them to escape to a new place (Traditional VR Spaces)
+
 •	It can happen that cancer patients are living their last few days and therefore providing a platform for 
 them to escape to places they’ve yearned for during their life but haven’t got opportunity to experience is a bliss
 
 **What he felt was the biggest concern**:
+
 •	It can de-stabilize the patient especially if the patient is a child or a senior citizen in a sense that it can leave them yearning to actually touch/hug/meet their family/loved ones and VR in that case creates a barrier instead. 
+
 •	Getting into a space as “Avatars” is no more than a multi-dimensional gaming experience. Instead can it be photo-realistic both in terms of viewing family members and the environment? I think putting them into real-like surroundings like the Traditional VR does makes more sense than putting them inside a game. And they should see their family as they see them in real-life and not like an avatar.
 
 **Suggestions**:
+
 Why can’t we have a BEAM robot (telepresence) back at patient’s home through which he can roam around his house, see what his mom, dad, sister etc. are doing and feel like at home. I believe that solves the problem of Isolation better. Is VR really needed for solving the isolation problem? I don’t think so.
 
 
 **Participant Name**:Tim (Name Changed)
+
 **Occupation**:(Recent Immigrant) Visiting Professor at Rutgers University
 
 **What he felt was the biggest promise**:
+
 •	A great way to stay distracted from the hospital smell and environment. 
+
 •	Since two of my senses (Sight and Hearing) are away in a space virtually created around me, I would feel good about it. 
 
 **What he felt was the biggest concern**:
+
 •	Talking about isolation, I think what you are saying is like doing too much to a simple problem. For instance, me and my brother (he’s at London) video-conferenced our grandparents on Diwali. The satisfaction we felt with simple video call and the joy they felt there (which was clearly visible) was amazing. They were literally dancing and it was all a high-emotions thing. We sure can have Chemotherapy patients do video calls to their family, then why so much additional not so realistic play with VR?
 
 **Suggestions**:
+
 I would say that the Isolation use case for VR is rather weak despite VR being a strong technology and I feel you should pivot around your use case and rather talk to real-patients to understand what exactly do they want to get rid of while in the cancer treatment room. Maybe a simple video call in VR (wearing headset) can work during surgery.
 
 
 **Participant Name**:Martha (Name Changed)
+
 **Occupation**:(Housewife) Cancer Survivor
 
 **Background**:
+
 I underwent treatment for more than 2 years and at times your will-power breaks. You start behaving crazy and scared anticipating what will happen to you. (Need to teach patience somehow.)
+
 There were times when blood infusions used to last for more than 10 hours a day and I couldn’t help but read (newspapers, magazines, books).
 
 **Comments**:
+
 •	I think it will leave them yearning for more and can become more stressful thinking that they are in reality trapped and can probably never visit these places really (especially for kids at advanced stages)
 
 **Suggestions**:
+
 •	Try addressing Depression and Fear which traps you in form of sporadic moments.
+
 •	Many patients are anxious during the between-surgery period and if something can be done to distract them during those hours can also calm them down mentally.
 
 
 **Participant Name**:Jenny (Name Changed)
+
 **Occupation**:IT Engineer
  
 **What she felt was the biggest promise**:
+
 •	Liked the idea that the patient can somehow leave the hospital room. Not only with cancer but with any other major surgery, hospital environments can get sickening.
+
 •	The community thing is unique and not much is being done around that, so definitely pursue it. 
 
 **What she felt was the biggest concern**:
+
 •	It can get harmful for eyes especially with children having low immunity. It can possibly cause severe eye strains and increase myopia. I know someone who had that experience.
+
 •	Too much dependency on technology. Technology should be the means and not the solution. Instead can there be a virtual reality space where the patient is not asked to wear any headset or for that matter any gadget on their bodies?
 

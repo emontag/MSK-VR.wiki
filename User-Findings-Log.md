@@ -60,6 +60,8 @@ Morris is a survivor of multiple cancers including prostate, thyroid, and lung.
 Patient felt anxious and nervous. Some of the Dr's were incompetent and would come in with colds while patient was undergoing treatment, the phlebotomist's could not veins. All told, it was a horrible experience. Patient got sick and was hospitalized for days.  Patient had no way to ease anxiety and nervousness but would have appreciated an opportunity to do so. Communal VR with family sounds like it has potential for the future.
 
 
+
+
 **Participant Name**: Viki (Name Changed)
 
 **Occupation**: Telecommunications Engineer

@@ -12,4 +12,14 @@
 4. Capitalize on the emotionally compelling aspect of our product when presenting to make people care.
 
 ## Crit #2
+
+1. Haptic feedback vibrations
+* One critter suggested we install some type of haptic feedback to give patients the feeling they are really touching loved ones
+2. Pediatric patients validation
+* Critters agreed that pediatric patients would be the best target use case
+3. Hope Labs
+* One critter suggested we contact Hope Labs. They build video games for kids with terminal illnesses. 
+4. Online support groups for cancer
+* Another place to validate ideas and get feedback would be to visit online forums where parents of kids with cancer get and provide support. 
+
 ## Crit #3

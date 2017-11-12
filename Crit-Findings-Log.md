@@ -22,4 +22,10 @@
 4. Online support groups for cancer
 * Another place to validate ideas and get feedback would be to visit online forums where parents of kids with cancer get and provide support. 
 
-## Crit #3
+## Crit #3 11/7/17
+
+* "Virtual Memory" is what one critter used to describe the virtual gallery tour of photos. 
+* Critter had family members going through chemotherapy and loved the idea of uploading photos on, say, 10am every sunday morning for his dad to see at Chemo the following week.
+* * Important for this to be private. Just for dad. 
+* One benefit of communal VR: "Better Self" is displayed to kids and grandkids
+
